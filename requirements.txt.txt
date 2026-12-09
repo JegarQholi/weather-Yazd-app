@@ -1,0 +1,4 @@
+لیست پکیج های مورد نیاز:
+streamlit
+requests
+jdatetime
